@@ -4,9 +4,7 @@ Put in CI tool like Jenkins or other scheduler this:
 
 On UNIX:
 
-    JAR=freecycle-item-finder-1.0.1-SNAPSHOT-jar-with-dependencies.jar
-    cd /var/lib/jenkins/workspace/freecycle-item-finder
-    java -jar target/$JAR \
+    java -jar freecycle-item-finder-1.0.1-SNAPSHOT-jar-with-dependencies.jar \
     -Dfreecycle.email.user=youremail@exampled.com \
     -Dfreecycle.email.server=emailserver \
     -Dfreecycle.email.server.type=imap \
@@ -23,9 +21,7 @@ On UNIX:
 
 On Windows:
 
-    JAR=freecycle-item-finder-1.0.1-SNAPSHOT-jar-with-dependencies.jar
-    cd /var/lib/jenkins/workspace/freecycle-item-finder
-    java -jar target/$JAR ^
+    java -jar freecycle-item-finder-1.0.1-SNAPSHOT-jar-with-dependencies.jar ^
     -Dfreecycle.email.user=youremail@exampled.com ^
     -Dfreecycle.email.server=emailserver ^
     -Dfreecycle.email.server.type=imap ^
